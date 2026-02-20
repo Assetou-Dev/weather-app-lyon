@@ -15,3 +15,14 @@ Ce projet est une application météo développée avec **Next.js**, modifiée p
 
 ## 🛠️ Choix Techniques
 J'ai adapté la structure des données d'Open-Meteo pour qu'elle corresponde aux composants visuels existants, garantissant ainsi une interface stable et sans erreurs de date (`RangeError`).
+
+
+## 🚀 Installation et Utilisation Locale
+
+Si vous souhaitez cloner ce projet et l'exécuter sur votre machine, suivez ces étapes :
+
+### 1. Cloner le projet
+Ouvrez votre terminal et récupérez le dépôt :
+```bash
+git clone [https://github.com/Assetou-Dev/weather-app-lyon.git](https://github.com/Assetou-Dev/weather-app-lyon.git)
+cd weather-app-lyon
